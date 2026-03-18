@@ -1,0 +1,17 @@
+# Model Weights
+*.pth
+
+# Logs and Output files
+*.log
+*.out
+*.err
+
+# Images/Plots
+*.png
+
+# Data folder (usually contains large datasets)
+data/
+
+# Python cache
+__pycache__/
+.ipynb_checkpoints/
